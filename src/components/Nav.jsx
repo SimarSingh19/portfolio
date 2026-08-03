@@ -29,17 +29,17 @@ export default function Nav() {
               </Link>
             )
           )}
-          <Link to="/contact" className={location.pathname === "/contact" ? "is-active" : ""}>
+          {/* <Link to="/contact" className={location.pathname === "/contact" ? "is-active" : ""}>
             Contact
-          </Link>
+          </Link> */}
         </nav>
         <div className="nav__right">
-          <a className="nav__resume" href="Simar-Bhamra-Resume.pdf" download>
+          <a className="nav__cta" href="Simar-Bhamra-Resume.pdf" download>
             Résumé (PDF)
           </a>
-          <Link className="nav__cta" to="/contact">
+          {/* <Link className="nav__cta" to="/contact">
             Get in touch
-          </Link>
+          </Link> */}
         </div>
       </div>
     </header>

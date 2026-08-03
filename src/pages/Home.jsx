@@ -193,7 +193,7 @@ function Experience() {
 
 function EducationExtras() {
   return (
-    <section id="education">
+    <section id="education" style={{display: "none"}}>
       <Reveal>
         <div className="wrap edu-grid">
           <div>
@@ -229,9 +229,12 @@ function ContactCTA() {
             Open to frontend and React roles. Send a message and I'll reply the same day.
           </p>
           <div className="contact__row">
-            <Link className="btn btn--primary" to="/contact">
-              Go to contact page
-            </Link>
+            {/* <Link className="btn btn--primary" to="/contact">
+              contact
+            </Link> */}
+            <a className="btn btn--primary" href="Simar-Bhamra-Resume.pdf" download>
+              Download Résumé (PDF)
+            </a>
           </div>
         </Reveal>
       </div>
