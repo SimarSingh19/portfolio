@@ -96,6 +96,12 @@
   padding-top: 120px;
   padding-bottom: 100px;
 }
+@media (max-width: 575px) {
+  .hero {
+    padding-top: 50px;
+    padding-bottom: 50px;
+  }
+}
 
 .hero__name {
   font-size: clamp(42px, 7vw, 76px);
@@ -528,7 +534,7 @@
 
 @media (max-width: 480px) {
   .site-footer__inner {
-    flex-direction: column;
+    /* flex-direction: column; */
     gap: 6px;
   }
 }
