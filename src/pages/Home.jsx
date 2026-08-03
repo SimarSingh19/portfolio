@@ -1,9 +1,14 @@
-import { useEffect } from "react";
+import { useEffect, useRef } from "react";
 import { useLocation, Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { profile, skillGroups, experience, featuredWork, projects, education, extras } from "../data";
 import SiteFrame from "../components/SiteFrame";
 import Reveal from "../components/Reveal";
+import Typewriter from "../components/Typewriter";
+import Counter from "../components/Counter";
+import Marquee from "../components/Marquee";
+import Spotlight from "../components/Spotlight";
+import TiltCard from "../components/TiltCard";
 
 const heroContainer = {
   hidden: {},
@@ -17,31 +22,87 @@ const heroItem = {
   show: { opacity: 1, y: 0, transition: { duration: 0.6, ease: [0.22, 1, 0.36, 1] } },
 };
 
+const ROLE_WORDS = [
+  "React interfaces.",
+  "member portals.",
+  "admin dashboards.",
+  "booking systems.",
+  "pixel-perfect UI.",
+];
+
+const STATS = [
+  { value: 4.5, suffix: "+", label: "Years experience", precision: 1 },
+  { value: 20, suffix: "+", label: "Sites shipped", precision: 0 },
+  { value: 12, suffix: "+", label: "Tools & frameworks", precision: 0 },
+];
+
 function Hero() {
+  const containerRef = useRef(null);
+
+  const heroTechIcons = [
+    {
+      className: "hero__float--react",
+      src: "https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg",
+      alt: "React logo",
+    },
+    {
+      className: "hero__float--ts",
+      src: "https://mui.com/static/logo.png",
+      alt: "Material UI logo",
+    },
+    {
+      className: "hero__float--css",
+      src: "https://upload.wikimedia.org/wikipedia/commons/6/62/CSS3_logo.svg",
+      alt: "CSS3 logo",
+    },
+    {
+      className: "hero__float--vite",
+      src: "https://vitejs.dev/logo.svg",
+      alt: "Vite logo",
+    },
+  ];
+
   return (
-    <section id="top" className="hero">
+    <section id="top" className="hero" ref={containerRef}>
+      <Spotlight containerRef={containerRef} />
+      <div className="hero__blob hero__blob--a" />
+      <div className="hero__blob hero__blob--b" />
+      {heroTechIcons.map((item) => (
+        <div key={item.className} className={`hero__float ${item.className}`}>
+          <img src={item.src} alt={item.alt} className="hero__float-icon" />
+        </div>
+      ))}
       <div className="wrap">
         <motion.div variants={heroContainer} initial="hidden" animate="show">
+          <motion.div className="availability-badge" variants={heroItem}>
+            <span className="availability-badge__dot" />
+            Available for new opportunities
+          </motion.div>
+
           <motion.p className="eyebrow" variants={heroItem}>
             &lt;FrontendDeveloper /&gt;
           </motion.p>
+
           <motion.h1 className="hero__name" variants={heroItem}>
             {profile.name}
           </motion.h1>
+
           <motion.p className="hero__role" variants={heroItem}>
-            {profile.focus}
+            I build <Typewriter words={ROLE_WORDS} />
           </motion.p>
+
           <motion.p className="hero__summary" variants={heroItem}>
             {profile.summary}
           </motion.p>
+
           <motion.div className="hero__actions" variants={heroItem}>
             <a className="btn btn--primary" href="#work">
               See the work
             </a>
-            <Link className="btn btn--ghost" to="/contact">
+            {/* <Link className="btn btn--ghost" to="/contact">
               Get in touch
-            </Link>
-            <a className="btn btn--outline" href="Simar-Bhamra-Resume.pdf" download>
+            </Link> */}
+            <a className="btn btn--ghost" href="Simar-Bhamra-Resume.pdf" download>
               <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
                 <path
                   d="M7 1v8m0 0L4 6m3 3l3-3M2 11.5v.5a1 1 0 001 1h8a1 1 0 001-1v-.5"
@@ -54,12 +115,16 @@ function Hero() {
               Download résumé
             </a>
           </motion.div>
-          <motion.div className="hero__meta" variants={heroItem}>
-            <span>{profile.location}</span>
-            <span className="hero__meta-sep">·</span>
-            <span>4.5+ years experience</span>
-            <span className="hero__meta-sep">·</span>
-            <span>{profile.phone}</span>
+
+          <motion.div className="hero__stats" variants={heroItem}>
+            {STATS.map((s) => (
+              <div className="hero__stat" key={s.label}>
+                <span className="hero__stat-num">
+                  <Counter value={s.value} suffix={s.suffix} precision={s.precision} />
+                </span>
+                <span className="hero__stat-label">{s.label}</span>
+              </div>
+            ))}
           </motion.div>
         </motion.div>
       </div>
@@ -67,19 +132,41 @@ function Hero() {
   );
 }
 
+function StackMarquee() {
+  return (
+    <div className="stack-marquee">
+      <Marquee />
+    </div>
+  );
+}
+
 function Skills() {
+  const skillIcons = {
+    Core: "◎",
+    React: "⚛",
+    Styling: "✦",
+    Practice: "⚙",
+  };
+
   return (
     <section id="skills">
       <div className="wrap">
         <Reveal>
-          <p className="eyebrow">stack</p>
+          <p className="eyebrow">
+            <span className="eyebrow__num">04</span> stack
+          </p>
           <h2 className="section-title">What I build with</h2>
         </Reveal>
         <div className="skills-grid">
           {skillGroups.map((group, i) => (
             <Reveal key={group.label} delay={i * 0.08}>
               <div className="skill-card">
-                <h3 className="skill-card__label">{group.label}</h3>
+                <div className="skill-card__top">
+                  <span className="skill-card__icon" aria-hidden="true">
+                    {skillIcons[group.label]}
+                  </span>
+                  <h3 className="skill-card__label">{group.label}</h3>
+                </div>
                 <ul className="skill-card__list">
                   {group.items.map((item) => (
                     <li key={item}>{item}</li>
@@ -99,7 +186,9 @@ function FeaturedWork() {
     <section id="featured">
       <div className="wrap">
         <Reveal>
-          <p className="eyebrow">featured case study</p>
+          <p className="eyebrow">
+            <span className="eyebrow__num">01</span> featured case study
+          </p>
           <h2 className="section-title">{featuredWork.name}</h2>
           <p className="featured__tagline">
             {featuredWork.tagline} —{" "}
@@ -114,7 +203,9 @@ function FeaturedWork() {
           {featuredWork.parts.map((part, i) => (
             <Reveal key={part.name} delay={i * 0.1}>
               <div className="featured__part">
-                <SiteFrame name={part.name} url={featuredWork.url} variant={part.variant} accent={part.accent} />
+                <TiltCard>
+                  <SiteFrame name={part.name} url={featuredWork.url} variant={part.variant} accent={part.accent} />
+                </TiltCard>
                 <h3 className="featured__part-name">{part.name}</h3>
                 <p className="featured__part-desc">{part.description}</p>
               </div>
@@ -131,7 +222,9 @@ function ProjectGrid() {
     <section id="work">
       <div className="wrap">
         <Reveal>
-          <p className="eyebrow">shipped sites</p>
+          <p className="eyebrow">
+            <span className="eyebrow__num">02</span> shipped sites
+          </p>
           <h2 className="section-title">More live projects</h2>
           <p className="section-sub">
             Production websites built end-to-end — from design handoff to a working, responsive interface.
@@ -141,7 +234,9 @@ function ProjectGrid() {
           {projects.map((p, i) => (
             <Reveal key={p.name} delay={(i % 4) * 0.07}>
               <article className="project-card">
-                <SiteFrame name={p.name} url={p.url} variant={p.variant} accent={p.accent} />
+                <TiltCard>
+                  <SiteFrame name={p.name} url={p.url} variant={p.variant} accent={p.accent} />
+                </TiltCard>
                 <div className="project-card__body">
                   <h3>{p.name}</h3>
                   <p>{p.tagline}</p>
@@ -160,7 +255,9 @@ function Experience() {
     <section id="experience">
       <div className="wrap">
         <Reveal>
-          <p className="eyebrow">experience</p>
+          <p className="eyebrow">
+            <span className="eyebrow__num">03</span> experience
+          </p>
           <h2 className="section-title">Where I've worked</h2>
         </Reveal>
         <div className="timeline">
@@ -193,18 +290,22 @@ function Experience() {
 
 function EducationExtras() {
   return (
-    <section id="education" style={{display: "none"}}>
+    <section id="education">
       <Reveal>
         <div className="wrap edu-grid">
           <div>
-            <p className="eyebrow">education</p>
+            <p className="eyebrow">
+              <span className="eyebrow__num">05</span> education
+            </p>
             <h3 className="edu-title">{education.degree}</h3>
             <p className="edu-sub">
               {education.school} · {education.period}
             </p>
           </div>
           <div>
-            <p className="eyebrow">additional</p>
+            <p className="eyebrow">
+              <span className="eyebrow__num">06</span> additional
+            </p>
             <p className="edu-sub">
               <strong>Languages —</strong> {extras.languages.join(", ")}
             </p>
@@ -223,15 +324,14 @@ function ContactCTA() {
     <section id="contact-cta" className="contact-cta">
       <div className="wrap">
         <Reveal>
-          <p className="eyebrow">get in touch</p>
+          <p className="eyebrow">
+            <span className="eyebrow__num">07</span> get in touch
+          </p>
           <h2 className="section-title">Let's build something.</h2>
           <p className="contact__sub">
             Open to frontend and React roles. Send a message and I'll reply the same day.
           </p>
           <div className="contact__row">
-            {/* <Link className="btn btn--primary" to="/contact">
-              contact
-            </Link> */}
             <a className="btn btn--primary" href="Simar-Bhamra-Resume.pdf" download>
               Download Résumé (PDF)
             </a>
@@ -249,7 +349,6 @@ export default function Home() {
     if (location.hash) {
       const el = document.querySelector(location.hash);
       if (el) {
-        // wait a tick so the page has laid out before scrolling
         requestAnimationFrame(() => el.scrollIntoView({ behavior: "smooth", block: "start" }));
       }
     } else {
@@ -260,6 +359,7 @@ export default function Home() {
   return (
     <>
       <Hero />
+      <StackMarquee />
       <FeaturedWork />
       <ProjectGrid />
       <Experience />

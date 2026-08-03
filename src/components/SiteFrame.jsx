@@ -4,6 +4,8 @@ const accentMap = {
   amber: "var(--amber)",
 };
 
+// Each variant is a small abstract sketch of an interface shape —
+// not a real screenshot, but a legible stand-in for "what kind of UI this is."
 function Sketch({ variant, color }) {
   const track = "rgba(244,242,234,0.06)";
   const trackStrong = "rgba(244,242,234,0.1)";

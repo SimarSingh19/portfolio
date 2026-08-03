@@ -20,7 +20,7 @@ export const skillGroups = [
   },
   {
     label: "Styling",
-    items: ["Tailwind CSS", "SCSS", "Bootstrap", "Responsive / Mobile-first"],
+    items: ["Tailwind CSS", "SCSS", "Bootstrap","Material UI", "Responsive / Mobile-first"],
   },
   {
     label: "Practice",

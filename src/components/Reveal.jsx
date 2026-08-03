@@ -1,5 +1,7 @@
 import { motion } from "framer-motion";
 
+// Wraps content so it fades + rises into view once, the first time it
+// crosses into the viewport. `delay` lets sibling elements stagger.
 export default function Reveal({ children, delay = 0, y = 22, className, as = "div" }) {
   const Comp = motion[as] || motion.div;
   return (
