@@ -191,7 +191,7 @@ function FeaturedWork() {
           </p>
           <h2 className="section-title">{featuredWork.name}</h2>
           <p className="featured__tagline">
-            {featuredWork.tagline} —{" "}
+            {featuredWork.tagline} -{" "}
             <a href={featuredWork.url} target="_blank" rel="noopener noreferrer" className="link">
               {featuredWork.url.replace(/^https?:\/\//, "").replace(/\/$/, "")}
             </a>
@@ -227,7 +227,7 @@ function ProjectGrid() {
           </p>
           <h2 className="section-title">More live projects</h2>
           <p className="section-sub">
-            Production websites built end-to-end — from design handoff to a working, responsive interface.
+            Production websites built end-to-end - from design handoff to a working, responsive interface.
           </p>
         </Reveal>
         <div className="project-grid">
@@ -307,10 +307,10 @@ function EducationExtras() {
               <span className="eyebrow__num">06</span> additional
             </p>
             <p className="edu-sub">
-              <strong>Languages —</strong> {extras.languages.join(", ")}
+              <strong>Languages -</strong> {extras.languages.join(", ")}
             </p>
             <p className="edu-sub">
-              <strong>Certifications —</strong> {extras.certifications.join(", ")}
+              <strong>Certifications -</strong> {extras.certifications.join(", ")}
             </p>
           </div>
         </div>

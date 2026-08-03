@@ -6,7 +6,7 @@ export const profile = {
   email: "simarsinghss19@gmail.com",
   phone: "+91 9926638901",
   summary:
-    "Frontend developer with 4.5+ years building responsive, production interfaces for real businesses — booking systems, member portals, admin dashboards, and e-commerce sites people actually use. I turn designs into clean, maintainable React components and sweat the details across devices and browsers.",
+    "Frontend developer with 4.5+ years building responsive, production interfaces for real businesses - booking systems, member portals, admin dashboards, and e-commerce sites people actually use. I turn designs into clean, maintainable React components and sweat the details across devices and browsers.",
 };
 
 export const skillGroups = [
@@ -32,7 +32,7 @@ export const experience = [
   {
     role: "Frontend Developer",
     org: "Alcyone Technologies Pvt. Ltd.",
-    period: "Feb 2022 — Present",
+    period: "Feb 2022 - Present",
     points: [
       "Build responsive websites and modern interfaces with React, TypeScript, Tailwind CSS, SCSS, and Bootstrap.",
       "Convert design requirements into accurate, mobile-friendly interfaces that hold up across devices and browsers.",
@@ -42,7 +42,7 @@ export const experience = [
   {
     role: "Website Designer",
     org: "Alfyi",
-    period: "Mar 2021 — Aug 2021",
+    period: "Mar 2021 - Aug 2021",
     points: [
       "Designed and built responsive website layouts with HTML, CSS, Bootstrap, and JavaScript.",
       "Converted visual concepts into functional, user-friendly pages, optimized across desktop, tablet, and mobile.",
@@ -52,7 +52,7 @@ export const experience = [
   {
     role: "Computer Operator",
     org: "Indore Municipal Corporation",
-    period: "Feb 2019 — Aug 2019",
+    period: "Feb 2019 - Aug 2019",
     points: [
       "Managed data entry, digital records, and routine administrative systems.",
       "Prepared and formatted official documents, reports, and correspondence.",
@@ -60,8 +60,6 @@ export const experience = [
   },
 ];
 
-// The Club Planner ecosystem — the largest, most technically deep body of work —
-// gets told as one connected case study rather than three flat bullet points.
 export const featuredWork = {
   name: "Club Planner",
   tagline: "Club Membership Management Platform",
@@ -81,7 +79,7 @@ export const featuredWork = {
       variant: "dashboard",
       accent: "accent",
       description:
-        "Staff CRM and admin platform: member management, leads, scheduling, POS, financials, and reporting — plus the React member portal it powers.",
+        "Staff CRM and admin platform: member management, leads, scheduling, POS, financials, and reporting - plus the React member portal it powers.",
     },
   ],
 };
@@ -148,7 +146,7 @@ export const projects = [
 export const education = {
   school: "Shri Atal Bihari Vajpayee Government Arts And Commerce College",
   degree: "Bachelor of Commerce (B.Com)",
-  period: "2017 — 2021",
+  period: "2017 - 2021",
 };
 
 export const extras = {

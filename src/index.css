@@ -84,7 +84,7 @@ button {
 
 .eyebrow::before {
   content: "";
-  width: 16px;
+  width: 8px;
   height: 1px;
   background: var(--mint);
   display: inline-block;
