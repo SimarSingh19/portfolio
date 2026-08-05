@@ -6,8 +6,26 @@ export const profile = {
   email: "simarsinghss19@gmail.com",
   phone: "+91 9926638901",
   summary:
-    "Frontend developer with 4.5+ years building responsive, production interfaces for real businesses - booking systems, member portals, admin dashboards, and e-commerce sites people actually use. I turn designs into clean, maintainable React components and sweat the details across devices and browsers.",
+    "Frontend Developer with 4.5+ years of experience in web design and frontend development, including 2+ years of hands-on experience with React.js. I've worked on a wide range of projects, production interfaces for real businesses - booking systems, member portals, admin dashboards, and e-commerce sites people actually use. I turn designs into clean, maintainable React components and sweat the details across devices and browsers.",
 };
+
+export const socialLinks = [
+  {
+    label: "Instagram",
+    href: "https://www.instagram.com/sunny_singhss?igsh=NXdxeWVzdzlxenR5&utm_source=qr",
+    icon: "instagram",
+  },
+  {
+    label: "LinkedIn",
+    href: "https://www.linkedin.com/in/simar-bhamra-773155191?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+    icon: "linkedin",
+  },
+  {
+    label: "Email",
+    href: `mailto:${profile.email}`,
+    icon: "email",
+  },
+];
 
 export const skillGroups = [
   {

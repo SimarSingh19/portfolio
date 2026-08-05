@@ -1,7 +1,7 @@
 import { useEffect, useRef } from "react";
 import { useLocation, Link } from "react-router-dom";
 import { motion } from "framer-motion";
-import { profile, skillGroups, experience, featuredWork, projects, education, extras } from "../data";
+import { profile, skillGroups, experience, featuredWork, projects, education, extras, socialLinks } from "../data";
 import SiteFrame from "../components/SiteFrame";
 import Reveal from "../components/Reveal";
 import Typewriter from "../components/Typewriter";
@@ -9,6 +9,7 @@ import Counter from "../components/Counter";
 import Marquee from "../components/Marquee";
 import Spotlight from "../components/Spotlight";
 import TiltCard from "../components/TiltCard";
+import SocialIcon from "../components/SocialIcon";
 
 const heroContainer = {
   hidden: {},
@@ -73,60 +74,71 @@ function Hero() {
         </div>
       ))}
       <div className="wrap">
-        <motion.div variants={heroContainer} initial="hidden" animate="show">
-          <motion.div className="availability-badge" variants={heroItem}>
-            <span className="availability-badge__dot" />
-            Available for new opportunities
-          </motion.div>
+        <div className="hero__grid">
+          <motion.div variants={heroContainer} initial="hidden" animate="show" className="hero__content">
+            <motion.div className="availability-badge" variants={heroItem}>
+              <span className="availability-badge__dot" />
+              Available for new opportunities
+            </motion.div>
 
-          <motion.p className="eyebrow" variants={heroItem}>
-            &lt;FrontendDeveloper /&gt;
-          </motion.p>
+            <motion.p className="eyebrow" variants={heroItem}>
+              &lt;FrontendDeveloper /&gt;
+            </motion.p>
 
-          <motion.h1 className="hero__name" variants={heroItem}>
-            {profile.name}
-          </motion.h1>
+            <motion.h1 className="hero__name" variants={heroItem}>
+              {profile.name}
+            </motion.h1>
 
-          <motion.p className="hero__role" variants={heroItem}>
-            I build <Typewriter words={ROLE_WORDS} />
-          </motion.p>
-
-          <motion.p className="hero__summary" variants={heroItem}>
-            {profile.summary}
-          </motion.p>
-
-          <motion.div className="hero__actions" variants={heroItem}>
-            <a className="btn btn--primary" href="#work">
-              See the work
-            </a>
-            {/* <Link className="btn btn--ghost" to="/contact">
-              Get in touch
-            </Link> */}
-            <a className="btn btn--ghost" href="Simar-Bhamra-Resume.pdf" download>
-              <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
-                <path
-                  d="M7 1v8m0 0L4 6m3 3l3-3M2 11.5v.5a1 1 0 001 1h8a1 1 0 001-1v-.5"
-                  stroke="currentColor"
-                  strokeWidth="1.4"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                />
-              </svg>
-              Download résumé
-            </a>
-          </motion.div>
-
-          <motion.div className="hero__stats" variants={heroItem}>
-            {STATS.map((s) => (
-              <div className="hero__stat" key={s.label}>
-                <span className="hero__stat-num">
-                  <Counter value={s.value} suffix={s.suffix} precision={s.precision} />
-                </span>
-                <span className="hero__stat-label">{s.label}</span>
+            <motion.div className="hero__media" variants={heroItem}>
+              <div className="hero__portrait-frame">
+                <img className="hero__portrait" src="/profile-portrait.jpg" alt="Portrait of Simar Bhamra" />
               </div>
-            ))}
+            </motion.div>
+
+            <motion.p className="hero__role" variants={heroItem}>
+              I build <Typewriter words={ROLE_WORDS} />
+            </motion.p>
+
+            <motion.p className="hero__summary" variants={heroItem}>
+              {profile.summary}
+            </motion.p>
+
+            <motion.div className="hero__actions" variants={heroItem}>
+              <a className="btn btn--primary" href="#work">
+                See the work
+              </a>
+              {/* <Link className="btn btn--ghost" to="/contact">
+                Get in touch
+              </Link> */}
+              <div className="hero__social" aria-label="Social links">
+                {socialLinks.map((link) => (
+                  <a
+                    key={link.label}
+                    className="hero__social-link"
+                    href={link.href}
+                    target="_blank"
+                    rel="noreferrer"
+                    aria-label={link.label}
+                    title={link.label}
+                  >
+                    <SocialIcon name={link.icon} />
+                  </a>
+                ))}
+              </div>
+            </motion.div>
+
+            <motion.div className="hero__stats" variants={heroItem}>
+              {STATS.map((s) => (
+                <div className="hero__stat" key={s.label}>
+                  <span className="hero__stat-num">
+                    <Counter value={s.value} suffix={s.suffix} precision={s.precision} />
+                  </span>
+                  <span className="hero__stat-label">{s.label}</span>
+                </div>
+              ))}
+            </motion.div>
           </motion.div>
-        </motion.div>
+        </div>
       </div>
     </section>
   );

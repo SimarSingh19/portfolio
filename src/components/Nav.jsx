@@ -58,9 +58,10 @@ export default function Nav() {
           </Link> */}
         </nav>
         <div className="nav__right">
-          <a className="nav__cta" href="Simar-Bhamra-Resume.pdf" download>
+          {/* <a className="nav__cta" href="Simar-Bhamra-Resume.pdf" download>
             Résumé (PDF)
-          </a>
+          </a> */}
+          <a className="btn btn--ghost" href="Simar-Bhamra-Resume.pdf" download> <svg width="14" height="14" viewBox="0 0 14 14" fill="none"> <path d="M7 1v8m0 0L4 6m3 3l3-3M2 11.5v.5a1 1 0 001 1h8a1 1 0 001-1v-.5" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" /> </svg> Download résumé </a>
           {/* <Link className="nav__cta" to="/contact">
             Get in touch
           </Link> */}
