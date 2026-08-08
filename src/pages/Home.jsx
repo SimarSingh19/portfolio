@@ -216,7 +216,7 @@ function FeaturedWork() {
             <Reveal key={part.name} delay={i * 0.1}>
               <div className="featured__part">
                 <TiltCard>
-                  <SiteFrame name={part.name} url={featuredWork.url} variant={part.variant} accent={part.accent} />
+                  <SiteFrame name={part.name} url={part.url} variant={part.variant} accent={part.accent} />
                 </TiltCard>
                 <h3 className="featured__part-name">{part.name}</h3>
                 <p className="featured__part-desc">{part.description}</p>
@@ -239,7 +239,7 @@ function ProjectGrid() {
           </p>
           <h2 className="section-title">More live projects</h2>
           <p className="section-sub">
-            Production websites built end-to-end - from design handoff to a working, responsive interface.
+            A selection of live projects I have designed and built using React, TSX, and standard HTML, with a focus on responsive layouts, thoughtful user experiences, and reliable performance across devices.
           </p>
         </Reveal>
         <div className="project-grid">
@@ -247,7 +247,7 @@ function ProjectGrid() {
             <Reveal key={p.name} delay={(i % 4) * 0.07}>
               <article className="project-card">
                 <TiltCard>
-                  <SiteFrame name={p.name} url={p.url} variant={p.variant} accent={p.accent} />
+                  <SiteFrame name={p.name} url={p.url} variant={p.variant} accent={p.accent} image={p.image} />
                 </TiltCard>
                 <div className="project-card__body">
                   <h3>{p.name}</h3>

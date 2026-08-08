@@ -1,3 +1,14 @@
+import vigorfitImg from '../public/vigorfit_img.png'
+import nexafitImg from '../public/nexafit_img.png'
+import alphaImg from '../public/alpha_img.png'
+import gofitImg from '../public/gofit_img.png'
+import pilatesImg from '../public/pilates_img.png'
+import weddingWebImg from '../public/weddingweb_img.png'
+import fitnessImg from '../public/deloftfitness_img.png'
+import stockmanImg from '../public/stockman_img.png'
+import comfortLifeImg from '../public/confortlife_img.png'
+import vibeImg from '../public/vite_img.png'
+
 export const profile = {
   name: "Simar Bhamra",
   role: "Frontend Developer",
@@ -11,20 +22,30 @@ export const profile = {
 
 export const socialLinks = [
   {
-    label: "Instagram",
-    href: "https://www.instagram.com/sunny_singhss?igsh=NXdxeWVzdzlxenR5&utm_source=qr",
-    icon: "instagram",
-  },
-  {
     label: "LinkedIn",
     href: "https://www.linkedin.com/in/simar-bhamra-773155191?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
     icon: "linkedin",
+  },
+  {
+    label: "Naukri",
+    href: "https://www.naukri.com/mnjuser/profile?id=&altresid",
+    icon: "naukri",
+  },
+  {
+    label: "Indeed",
+    href: "https://profile.indeed.com/?hl=en_IN&co=IN&from=gnav-homepage",
+    icon: "indeed",
   },
   {
     label: "Email",
     href: `mailto:${profile.email}`,
     icon: "email",
   },
+  {
+    label: "Instagram",
+    href: "https://www.instagram.com/sunny_singhss?igsh=NXdxeWVzdzlxenR5&utm_source=qr",
+    icon: "instagram",
+  }
 ];
 
 export const skillGroups = [
@@ -87,6 +108,7 @@ export const featuredWork = {
   parts: [
     {
       name: "CP Member Portal",
+      url: "https://development.clubplanner.app/client/member/login",
       variant: "shop",
       accent: "mint",
       description:
@@ -94,6 +116,7 @@ export const featuredWork = {
     },
     {
       name: "CP Core",
+      url: "https://development.clubplanner.app/account/login",
       variant: "dashboard",
       accent: "accent",
       description:
@@ -104,46 +127,12 @@ export const featuredWork = {
 
 export const projects = [
   {
-    name: "Wedding Web",
-    tagline: "Wedding venue booking website",
-    url: "https://wedding-web-sooty.vercel.app/",
-    variant: "landing",
-    accent: "amber",
-  },
-  {
     name: "Alfa Fitness",
     tagline: "Fitness club management platform",
     url: "http://alfafitness.myclubapp.be/",
     variant: "dashboard",
     accent: "mint",
-  },
-  {
-    name: "Comfort for Life",
-    tagline: "Personal training wellness website",
-    url: "https://www.comfort-for-life.be/",
-    variant: "landing",
-    accent: "accent",
-  },
-  {
-    name: "DNCE Factory",
-    tagline: "Dance classes booking website",
-    url: "https://www.dnce-factory.be/",
-    variant: "booking",
-    accent: "amber",
-  },
-  {
-    name: "De Loft Fitness",
-    tagline: "Fitness coaching membership website",
-    url: "https://www.deloft-fitness.be/",
-    variant: "dashboard",
-    accent: "accent",
-  },
-  {
-    name: "Dranken Stockman",
-    tagline: "Beverage retail business website",
-    url: "https://drankenstockman.com/",
-    variant: "shop",
-    accent: "mint",
+    image: alphaImg,
   },
   {
     name: "GoFit",
@@ -151,6 +140,7 @@ export const projects = [
     url: "http://gofit.myclubapp.be/",
     variant: "dashboard",
     accent: "amber",
+    image: gofitImg,
   },
   {
     name: "The Vibe",
@@ -158,7 +148,71 @@ export const projects = [
     url: "https://the-vibe.be/",
     variant: "landing",
     accent: "mint",
+    image: vibeImg,
   },
+  {
+    name: "Pilates Corner",
+    tagline: "Pilates studio website",
+    url: "https://www.pilatescorner.be/",
+    variant: "landing",
+    accent: "mint",
+    image: pilatesImg,
+  },
+  {
+    name: "Vigor Fit",
+    tagline: "Fitness and personal training website",
+    url: "https://vigor-fit.vercel.app/",
+    variant: "landing",
+    accent: "mint",
+    image: vigorfitImg,
+  },
+  {
+    name: "Nexa Fit",
+    tagline: "Fitness and personal training website",
+    url: "https://nexa-fit-alpha.vercel.app/",
+    variant: "landing",
+    accent: "mint",
+    image: nexafitImg,
+  },
+  // {
+  //   name: "DNCE Factory",
+  //   tagline: "Dance classes booking website",
+  //   url: "https://www.dnce-factory.be/",
+  //   variant: "booking",
+  //   accent: "amber",
+  // },
+  {
+    name: "Wedding Web",
+    tagline: "Wedding venue booking website",
+    url: "https://wedding-web-sooty.vercel.app/",
+    variant: "landing",
+    accent: "amber",
+    image: weddingWebImg,
+  },
+  {
+    name: "De Loft Fitness",
+    tagline: "Fitness coaching membership website",
+    url: "https://www.deloft-fitness.be/",
+    variant: "dashboard",
+    accent: "accent",
+    image: fitnessImg,
+  },
+  {
+    name: "Dranken Stockman",
+    tagline: "Beverage retail business website",
+    url: "https://drankenstockman.com/",
+    variant: "shop",
+    accent: "mint",
+    image: stockmanImg,
+  },
+  {
+    name: "Comfort for Life",
+    tagline: "Personal training wellness website",
+    url: "https://www.comfort-for-life.be/",
+    variant: "landing",
+    accent: "accent",
+    image: comfortLifeImg,
+  }
 ];
 
 export const education = {

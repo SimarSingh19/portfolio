@@ -1,3 +1,5 @@
+import { useState } from "react";
+
 const accentMap = {
   accent: "var(--accent)",
   mint: "var(--mint)",
@@ -97,7 +99,7 @@ function Sketch({ variant, color }) {
   );
 }
 
-export default function SiteFrame({ name, url, variant = "landing", accent = "accent" }) {
+export default function SiteFrame({ name, url, variant = "landing", accent = "accent", image }) {
   const color = accentMap[accent] || accentMap.accent;
   const cleanUrl = url.replace(/^https?:\/\//, "").replace(/\/$/, "");
 
@@ -116,7 +118,15 @@ export default function SiteFrame({ name, url, variant = "landing", accent = "ac
         <span className="site-frame__url">{cleanUrl}</span>
       </div>
       <div className="site-frame__body">
-        <Sketch variant={variant} color={color} />
+        {image ? (
+          <img
+            className="site-frame__image"
+            src={image}
+            alt={`${name} website preview`}
+          />
+        ) : (
+          <Sketch variant={variant} color={color} />
+        )}
         <div className="site-frame__hover">
           <span>Visit live site</span>
           <svg width="14" height="14" viewBox="0 0 14 14" fill="none">

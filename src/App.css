@@ -329,6 +329,14 @@
   line-height: 0;
 }
 
+.site-frame__image {
+  display: block;
+  width: 100%;
+  /* aspect-ratio: 340 / 190; */
+  /* min-height: 180px; */
+  object-fit: cover;
+}
+
 .site-frame__hover {
   position: absolute;
   inset: 0;
@@ -377,6 +385,15 @@
   grid-template-columns: repeat(2, 1fr);
   gap: 28px;
   margin-top: 40px;
+}
+
+@media (max-width: 900px) {
+  .featured__parts{
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr))
+  }
+  .site-frame__url{
+    max-width: 200px;
+  }
 }
 
 .featured__part-name {
@@ -432,6 +449,9 @@
   display: grid;
   grid-template-columns: 20px 1fr;
   gap: 24px;
+}
+@media (max-width: 900px) {
+  .timeline__item{gap:1rem;}
 }
 
 .timeline__rail {
