@@ -63,7 +63,7 @@ export const skillGroups = [
   },
   {
     label: "Practice",
-    items: ["Cross-browser Testing", "Performance Optimization", "Debugging", "Design-to-Code", "Git", "Vercel"],
+    items: ["Cross-browser Testing", "Performance Optimization", "Debugging", "Jira -Ticket Management", "Git", "Vercel"],
   },
 ];
 
