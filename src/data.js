@@ -71,7 +71,7 @@ export const experience = [
   {
     role: "Frontend Developer",
     org: "Alcyone Technologies Pvt. Ltd.",
-    period: "Feb 2022 - Present",
+    period: "Feb 2022 - July 2026",
     points: [
       "Build responsive websites and modern interfaces with React, TypeScript, Tailwind CSS, SCSS, and Bootstrap.",
       "Convert design requirements into accurate, mobile-friendly interfaces that hold up across devices and browsers.",
