@@ -74,6 +74,7 @@ export const experience = [
     period: "Feb 2022 - July 2026",
     points: [
       "Build responsive websites and modern interfaces with React, TypeScript, Tailwind CSS, SCSS, and Bootstrap.",
+      "Implemented React functionality using reusable components, Hooks, Redux/state management, form validations, dynamic data rendering, API integration, and interactive UI features.",
       "Convert design requirements into accurate, mobile-friendly interfaces that hold up across devices and browsers.",
       "Debug frontend issues, improve performance, and work directly with designers and developers to ship reliable projects.",
     ],
