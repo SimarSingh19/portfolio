@@ -1254,7 +1254,7 @@
   position: relative;
   width: 100%;
   min-height: 740px;
-  padding: 82px 28px 60px;
+  padding: 82px 28px 82px;
 }
 
 .marquee__heading {
@@ -1342,7 +1342,7 @@
 
 /* Keep the desktop field loose while preserving the label below each mark. */
 .marquee__item > span {
-  max-width: 150px;
+  /* max-width: 150px; */
   overflow: hidden;
   text-overflow: ellipsis;
 }
@@ -1351,7 +1351,7 @@
 @media (max-width: 640px) {
   .marquee {
     min-height: 0;
-    padding: 64px 15px 58px;
+    padding: 64px 15px 64px;
   }
   .marquee__field {
     position: relative;
