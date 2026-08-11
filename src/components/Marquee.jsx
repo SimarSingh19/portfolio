@@ -1,5 +1,6 @@
 const DEFAULT_ITEMS = [
   "React.js",
+  "Next.js",
   "TypeScript",
   "JavaScript ES6+",
   "Redux",
@@ -17,6 +18,7 @@ const DEFAULT_ITEMS = [
 
 const SKILL_LOGOS = {
   "React.js": "react",
+  "Next.js": "nextdotjs",
   TypeScript: "typescript",
   "JavaScript ES6+": "javascript",
   Redux: "redux",

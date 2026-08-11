@@ -75,6 +75,7 @@ export const experience = [
     points: [
       "Build responsive websites and modern interfaces with React, TypeScript, Tailwind CSS, SCSS, and Bootstrap.",
       "Implemented React functionality using reusable components, Hooks, Redux/state management, form validations, dynamic data rendering, API integration, and interactive UI features.",
+      "Hands-on experience with Next.js App Router, including layouts, nested routing, Server/Client Components, API routes, and responsive UI development.",
       "Convert design requirements into accurate, mobile-friendly interfaces that hold up across devices and browsers.",
       "Debug frontend issues, improve performance, and work directly with designers and developers to ship reliable projects.",
     ],
