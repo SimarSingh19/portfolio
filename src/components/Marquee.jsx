@@ -10,7 +10,11 @@ const DEFAULT_ITEMS = [
   "Bootstrap",
   "Material UI",
   "HTML5",
-  "Responsive / Mobile-first",
+  "Responsiveness",
+  "Node.js",
+  "Express.js",
+  "MongoDB",
+  "REST APIs",
   "Git",
   "Vercel",
   "Jira",
@@ -28,7 +32,11 @@ const SKILL_LOGOS = {
   Bootstrap: "bootstrap",
   "Material UI": "mui",
   HTML5: "html5",
-  "Responsive / Mobile-first": "responsive",
+  "Responsiveness": "responsive",
+  "Node.js": "node.js",
+  "Express.js": "express",
+  MongoDB: "mongodb",
+  "REST APIs": "json",
   Git: "git",
   Vercel: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg",
   Jira: "jira",
@@ -54,7 +62,7 @@ export default function Marquee({ items = DEFAULT_ITEMS }) {
       <div className="marquee__field" aria-label="Frontend skills">
         {items.map((item, i) => (
           <span className={`marquee__item marquee__item--${i + 1}`} key={`${item}-${i}`}>
-            {item === "Responsive / Mobile-first" ? (
+            {item === "Responsiveness" ? (
               <ResponsiveLogo />
             ) : (
               <img

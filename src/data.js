@@ -17,7 +17,8 @@ export const profile = {
   email: "simarsinghss19@gmail.com",
   phone: "+91 9926638901",
   summary:
-    "Frontend Developer with 4.5+ years of experience in web design and frontend development, including 2+ years of hands-on experience with React.js and Next.js (App Router). I've worked on a wide range of projects, production interfaces for real businesses - booking systems, member portals, admin dashboards, and e-commerce sites people actually use. I turn designs into clean, maintainable React components and sweat the details across devices and browsers.",
+    // "Frontend Developer with 4.5+ years of experience in web design and frontend development, including 2+ years of hands-on experience with React.js and Next.js (App Router). I've worked on a wide range of projects, production interfaces for real businesses - booking systems, member portals, admin dashboards, and e-commerce sites people actually use. I turn designs into clean, maintainable React components and sweat the details across devices and browsers.",
+    "Frontend Developer with 4.5+ years of experience in web design and frontend development, including 2+ years of hands-on experience with React.js and Next.js (App Router). I've worked on a wide range of projects — production interfaces for real businesses: booking systems, member portals, admin dashboards, and e-commerce sites people actually use. I turn designs into clean, maintainable React components, sweat the details across devices and browsers, and have additional hands-on experience building REST APIs using Node.js, Express.js, and MongoDB."
 };
 
 export const socialLinks = [
@@ -41,11 +42,11 @@ export const socialLinks = [
     href: `mailto:${profile.email}`,
     icon: "email",
   },
-  {
-    label: "Instagram",
-    href: "https://www.instagram.com/sunny_singhss?igsh=NXdxeWVzdzlxenR5&utm_source=qr",
-    icon: "instagram",
-  }
+  // {
+  //   label: "Instagram",
+  //   href: "https://www.instagram.com/sunny_singhss?igsh=NXdxeWVzdzlxenR5&utm_source=qr",
+  //   icon: "instagram",
+  // }
 ];
 
 export const skillGroups = [
@@ -62,6 +63,10 @@ export const skillGroups = [
     items: ["Tailwind CSS", "SCSS", "Bootstrap","Material UI", "Responsive / Mobile-first"],
   },
   {
+    label: "Backend",
+    items: ["Node.js", "Express.js", "MongoDB", "REST API Development"],
+  },
+  {
     label: "Practice",
     items: ["Cross-browser Testing", "Performance Optimization", "Debugging", "Jira -Ticket Management", "Git", "Vercel"],
   },
@@ -75,14 +80,15 @@ export const experience = [
     points: [
       "Build responsive websites and modern interfaces with React, TypeScript, Tailwind CSS, SCSS, and Bootstrap.",
       "Implemented React functionality using reusable components, Hooks, Redux/state management, form validations, dynamic data rendering, API integration, and interactive UI features.",
-      "Hands-on experience with Next.js App Router, including layouts, nested routing, Server/Client Components, API routes, and responsive UI development.",
+      // "Hands-on experience with Next.js App Router, including layouts, nested routing, Server/Client Components, API routes, and responsive UI development.",
+      "Hands-on experience with Next.js App Router, including layouts, nested routing, Server/Client Components, API routes, and responsive UI development. Also built and integrated REST APIs using Node.js and Express.js, handling data flow between frontend and backend with clean, maintainable endpoint structures.",
       "Convert design requirements into accurate, mobile-friendly interfaces that hold up across devices and browsers.",
       "Debug frontend issues, improve performance, and work directly with designers and developers to ship reliable projects.",
     ],
   },
   {
     role: "Website Designer",
-    org: "Alfyi",
+    org: "Alfyi (Internship)",
     period: "Mar 2021 - Aug 2021",
     points: [
       "Designed and built responsive website layouts with HTML, CSS, Bootstrap, and JavaScript.",
@@ -114,7 +120,8 @@ export const featuredWork = {
       variant: "shop",
       accent: "mint",
       description:
-        "Self-service app for members: bookings, memberships, invoices, workouts, webshop, gift cards, a community feed, and multi-account family management.",
+        // "Self-service app for members: bookings, memberships, invoices, workouts, webshop, gift cards, a community feed, and multi-account family management.",
+          "Self-service app for members built with React and Redux: bookings, memberships, invoices, workouts, webshop, gift cards, a community feed, and multi-account family management. Redux manages complex state across multi-account and family member workflows for a consistent, responsive experience.",        
     },
     {
       name: "CP Core",
@@ -171,6 +178,7 @@ export const projects = [
   {
     name: "Nexa Fit",
     tagline: "Fitness and personal training website",
+    // tagline: "Modern personal training brand site built with Vite React and Redux — coaching programs, trainer profiles, and dynamic content with centralized state management.",
     url: "https://nexa-fit-alpha.vercel.app/",
     variant: "landing",
     accent: "mint",
@@ -186,6 +194,7 @@ export const projects = [
   {
     name: "Wedding Web",
     tagline: "Wedding venue booking website",
+    // tagline: "Responsive wedding venue booking website built with React and Redux, featuring venue discovery, service info, pricing, and a multi-step booking flow with managed state.",
     url: "https://wedding-web-sooty.vercel.app/",
     variant: "landing",
     accent: "amber",
