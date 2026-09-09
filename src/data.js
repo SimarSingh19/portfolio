@@ -18,7 +18,7 @@ export const profile = {
   phone: "+91 9926638901",
   summary:
     // "Frontend Developer with 4.5+ years of experience in web design and frontend development, including 2+ years of hands-on experience with React.js and Next.js (App Router). I've worked on a wide range of projects, production interfaces for real businesses - booking systems, member portals, admin dashboards, and e-commerce sites people actually use. I turn designs into clean, maintainable React components and sweat the details across devices and browsers.",
-    "Frontend Developer with 4.5+ years of experience in web design and frontend development, including 3 years of hands-on experience with React.js and Next.js (App Router). I've worked on a wide range of projects — production interfaces for real businesses: booking systems, member portals, admin dashboards, and e-commerce sites people actually use. I turn designs into clean, maintainable React components, sweat the details across devices and browsers, and have additional hands-on experience building REST APIs using Node.js, Express.js, and MongoDB."
+    "Frontend Developer with 4.5+ years of experience in web design and frontend development, Experience with React.js and Next.js (App Router). I've worked on a wide range of projects — production interfaces for real businesses: booking systems, member portals, admin dashboards, and e-commerce sites people actually use. I turn designs into clean, maintainable React components, sweat the details across devices and browsers, and have additional hands-on experience building REST APIs using Node.js, Express.js, and MongoDB."
 };
 
 export const socialLinks = [
