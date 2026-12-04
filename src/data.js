@@ -11,7 +11,7 @@ import vibeImg from '../public/vite_img.png'
 
 export const profile = {
   name: "Simar Bhamra",
-  role: "Frontend Developer",
+  role: "Website Developer",
   focus: "React · TypeScript · UI Engineering",
   location: "Indore, India",
   email: "simarsinghss19@gmail.com",
@@ -75,7 +75,7 @@ export const skillGroups = [
 
 export const experience = [
   {
-    role: "Frontend Developer",
+    role: "Website Developer",
     org: "Alcyone Technologies Pvt. Ltd.",
     period: "Feb 2022 - July 2026",
     points: [
